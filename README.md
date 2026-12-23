@@ -4,6 +4,11 @@ Software Engineer at **XP Inc.**, on the advisor hub where XP's financial adviso
 
 I'm now focusing on **AI engineering**: LLMs, RAG, AI agents and MCP.
 
+### Projects
+
+- [consorcio-agent](https://github.com/gabrielmatiolli/consorcio-agent): an agent that simulates Brazilian consortium plans, looks up the rules and registers a proposal only after a person approves it. C#/.NET MCP server, LangGraph agent in Python, local model, Langfuse tracing.
+- [rag-consorcio](https://github.com/gabrielmatiolli/rag-consorcio): question answering over Brazilian consortium rules, citing the articles it used. Hybrid search with Postgres and pgvector, reranking and an evaluation set.
+
 ### Highlights at XP
 
 - The advisor hub has raised R$ 2 billion in consortium, and in 2026 its share of XP's consortium sales grew from 12% to 45%.
